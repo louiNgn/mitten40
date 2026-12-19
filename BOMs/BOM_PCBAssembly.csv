@@ -1,0 +1,14 @@
+Designator,Footprint,Quantity,Value,LCSC Part #,Unit Price (USD),Amount Payable (USD),Product Link
+"C1, C2, C3, C5, C8",0402,5,100nF,C60474,0.0095,0.0475,https://jlcpcb.com/partdetail/YAGEO-CC0402KRX7R7BB104/C60474
+"C10, C11, C7",0402,3,1uF,C29266,0.0076,0.0228,https://jlcpcb.com/partdetail/C29266
+"C4, C9",0402,2,4.7uF,C368809,0.0149,0.0298,https://jlcpcb.com/partdetail/342854-CL05A475KP5NRNC/C368809
+C6,0402,1,10nF,C15195,0.0028,0.0028,https://jlcpcb.com/partdetail/C15195
+"D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D3, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D4, D40, D41, D42, D43, D44, D45, D46, D5, D6, D7, D8, D9",D_SOD-123,46,D,C2972760,0.0128,0.5888,https://jlcpcb.com/partdetail/3368026-1N4148SOD123/C2972760
+F1,0603,1,500mA,C136327,0.0472,0.0472,https://jlcpcb.com/partdetail/Shenzhen_JDTFuse-JFC06030500FS/C136327
+J3,USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A,1,USB_C_Receptacle_USB2.0_16P,C2765186,0.0750,0.0750,https://jlcpcb.com/partdetail/ShouHan-TYPE_C_16PIN_2MD_073/C2765186
+R1,0402,1,10k,C60490,0.0033,0.0033,https://jlcpcb.com/partdetail/RC0402FR-0710KL/C60490
+"R2, R3",0402,2,5.1k,C25905,0.0024,0.0048,https://jlcpcb.com/partdetail/C25905
+SW0,SW_SPST_TL3342,1,SW_Push,C2886898,1.0388,1.0388,https://jlcpcb.com/partdetail/eswitch-TL3342F160QG/C2886898
+U1,LQFP-48_7x7mm_P0.5mm,1,STM32F072CBT6,C81720,3.4572,3.4572,https://www.lcsc.com/product-detail/C81720.html
+U2,SOT-23-6,1,USBLC6-2SC6,C7519,0.1611,0.1611,https://jlcpcb.com/partdetail/C7519
+U3,SOT-23-3,1,XC6206P332MR-MS,C5252899,0.0167,0.84,https://www.lcsc.com/product-detail/C5252899.html
